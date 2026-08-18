@@ -1,0 +1,17 @@
+CognDB Benchmark Results
+
+Dataset:
+Nodes: 14,557
+Relationships: 20,000
+
+Query 1: Count Users
+Records Returned: 1
+Execution Time: 17339.09 ms
+
+Query 2: Count Relationships
+Records Returned: 1
+Execution Time: 318.82 ms
+
+Query 3: Find Connections
+Records Returned: 100
+Execution Time: 320.74 ms
